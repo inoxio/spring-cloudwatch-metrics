@@ -7,7 +7,7 @@ java = "21"
 # --- spring-boot
 spring-boot = "4.2.1"
 # --- aws-sdk
-aws-sdk = "2.61.2"
+aws-sdk = "2.61.3"
 # --- jackson
 jackson = "3.3.1"
 # --- slf4j
